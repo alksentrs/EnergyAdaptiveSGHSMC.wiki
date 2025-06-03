@@ -1,4 +1,4 @@
-# Energy-Adaptive SGHSMC Particle Filter for Quadrupedal Robot Tracking
+# Energy-Adaptive SGHSMC Particle Filter for Tracking
 
 Welcome to the project wiki for the **Energy-Adaptive Stochastic Gradient Hamiltonian Monte Carlo (SGHSMC) Particle Filter**. This repository provides a MATLAB implementation of the advanced particle filter described in:
 
